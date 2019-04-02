@@ -47,3 +47,21 @@ export LC_ALL=en_US.UTF-8
 export GOPATH=$HOME/Developer/GoglandProjects
 export PATH=$PATH:/usr/local/go/bin
 ```
+Updating ubuntu
+```
+sudo apt-get update  
+sudo apt-get upgrade
+```
+
+### 3. Installing MySQL
+```
+sudo apt-get -y install mysql-server
+sudo apt-get -y install mysql-client
+```
+Loggin
+```
+mysql -u root -p
+```
+Execute to create account
+```
+```
