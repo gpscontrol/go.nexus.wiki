@@ -1,6 +1,6 @@
 ### Installing
 
-1. Setting Access to AWS instance
+### 1. Setting Access to AWS instance
 Edit ssh config
 ```
 sudo vim /etc/ssh/sshd_config
@@ -14,7 +14,7 @@ Restart ssh service
 sudo systemctl restart sshd
 ```
 
-2. Initial Server Setup with Ubuntu 16.04
+### 2. Initial Server Setup with Ubuntu 16.04
 
 
 Set Locale
