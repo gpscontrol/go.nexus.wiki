@@ -64,4 +64,16 @@ mysql -u root -p
 ```
 Execute to create account
 ```
+CREATE USER 'ort'@'localhost' IDENTIFIED BY '123456';  
+GRANT ALL PRIVILEGES ON * . * TO 'ort'@'localhost'; 
+quit
+```
+Enter Account
+```
+mysql -u ort -p
+```
+Enter password
+```
+create database nexus;
+quit
 ```
