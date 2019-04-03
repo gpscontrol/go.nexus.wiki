@@ -52,6 +52,9 @@ Updating ubuntu
 ```
 sudo apt-get update  
 sudo apt-get upgrade
+sudo apt-get -y install supervisor
+sudo systemctl enable supervisor
+sudo systemctl start supervisor
 ```
 
 ### 3. Installing MySQL
@@ -122,4 +125,33 @@ Then compile
 ```
 go build
 ./nexus
+```
+
+Installing conf file for supervisor
+```
+cd /etc/supervisor/conf.d
+sudo vim nexusgo.conf 
+```
+Insert the following:
+```
+[supervisord]
+logfile=nexusgo.log
+loglevel=debug
+nodaemon=true
+
+[program:nexusgo]
+command=/home/ort/Developer/GoglandProjects/nexus/nexus
+directory=/home/ort/Developer/GoglandProjects/nexus
+autostart=true
+autorestart=true
+startretries=3
+```
+Load script
+```
+sudo supervisorctl
+```
+Inside
+```
+reload
+status
 ```
