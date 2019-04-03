@@ -212,6 +212,10 @@ cd ~/Developer
 mkdir react
 cd react
 ```
+**Edit src/ and change ip
+```
+sudo vim ~/Developer/react/react.nexus/src/SocketController.js
+```
 Installing supervisor
 ```
 cd /etc/supervisor/conf.d
@@ -231,4 +235,38 @@ directory=/home/ort/Developer/react/react.nexus:q
 autostart=true
 autorestart=true
 startretries=3
+```
+
+### Install Virtual tracker
+```
+cd ~/Developer/python
+git clone https://github.com/gpscontrol/python.emutracker.git
+```
+Edit program and change IP
+
+Installing supervisor
+```
+cd /etc/supervisor/conf.d
+sudo vim emu380.conf
+```
+Insert the following:
+```
+[supervisord]
+logfile=emu380.log
+loglevel=debug
+nodaemon=true
+
+
+[program:emu380]
+command=/home/ort/Developer/python/python.websocket/venv/bin/python2.7 emulate-mvt380.py
+directory=/home/ort/Developer/python/python.emutracker
+autostart=false
+autorestart=false
+startretries=0
+```
+Reload
+```
+sudo supervisorctl
+reload
+restart all
 ```
