@@ -75,5 +75,32 @@ mysql -u ort -p
 Enter password
 ```
 create database nexus;
+ CREATE TABLE `logger` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `imei` varchar(16) NOT NULL,
+  `time_stamp` datetime DEFAULT NULL,
+  `log` text,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=9678 DEFAULT CHARSET=utf8;
+
+CREATE TABLE `positions` (
+  `imei` varchar(16) NOT NULL,
+  `latitude` decimal(10,6) DEFAULT NULL,
+  `longitude` decimal(10,6) DEFAULT NULL,
+  `altitude` int(11) DEFAULT NULL,
+  `speed` float DEFAULT NULL,
+  `azimuth` float DEFAULT NULL,
+  PRIMARY KEY (`imei`)
+) ENGINE=InnoDB AUTO_INCREMENT=3272 DEFAULT CHARSET=utf8;
+
 quit
+```
+4. Installing GO
+```
+wget https://dl.google.com/go/go1.12.1.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.12.1.linux-amd64.tar.gz 
+cd ~
+mkdir $HOME/Developer
+mkdir $HOME/Developer/GoglandProjects
+go get github.com/go-sql-driver/mysql  
 ```
