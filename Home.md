@@ -1,4 +1,5 @@
 ### Installing
+## Open ports 8500 and 9002 AWS Instance
 
 ### 1. Setting Access to AWS instance
 Edit ssh config
@@ -95,12 +96,30 @@ CREATE TABLE `positions` (
 
 quit
 ```
-4. Installing GO
+### 4. Installing GO
 ```
 wget https://dl.google.com/go/go1.12.1.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.12.1.linux-amd64.tar.gz 
 cd ~
 mkdir $HOME/Developer
 mkdir $HOME/Developer/GoglandProjects
+```
+Installing dependencies
+```
 go get github.com/go-sql-driver/mysql  
+go get github.com/gorilla/websocket
+```
+Installing the NEXUX go server
+```
+git clone https://github.com/gpscontrol/go.nexus.git
+mv go.nexus nexus
+cd nexus
+vim nexus.go
+```
+
+Change ip address in nexus.go
+Then compile
+```
+go build
+./nexus
 ```
