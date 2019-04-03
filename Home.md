@@ -174,7 +174,7 @@ source venv/bin/activate
 pip install SimpleWebSocketServer
 pip freeze
 ```
-Installing 
+Installing supervisor
 cd /etc/supervisor/conf.d
 sudo vim nexusgo.conf 
 
@@ -203,4 +203,30 @@ reload
 sudo apt-get install nodejs
 sudo apt-get install npm
 nodejs -v
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+cd ~/Developer
+mkdir react
+cd react
+```
+Installing supervisor
+```
+cd /etc/supervisor/conf.d
+sudo vim nexusreact.conf
+```
+Insert the following:
+```
+[supervisord]
+logfile=nexusreact.log
+loglevel=debug
+nodaemon=true
+
+[program:nexusreact]
+command=/usr/local/bin/npm start
+directory=/home/ort/Developer/react/react.nexus:q
+:
+autostart=true
+autorestart=true
+startretries=3
 ```
