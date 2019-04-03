@@ -175,9 +175,11 @@ pip install SimpleWebSocketServer
 pip freeze
 ```
 Installing supervisor
+```
 cd /etc/supervisor/conf.d
 sudo vim nexusgo.conf 
-
+```
+Insert the following:
 ```
 [supervisord]
 logfile=websocket.log
