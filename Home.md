@@ -155,3 +155,52 @@ Inside
 reload
 status
 ```
+### 5. Installing python
+Installing pip
+```
+sudo apt-get install python-minimal
+sudo apt install python-pip
+sudo apt install virtualenv
+```
+Installing subdirectory
+```
+cd ~/Developer
+mkdir python
+cd python
+git clone https://github.com/gpscontrol/python.websocket.git
+cd python.websocket
+virtualenv venv
+source venv/bin/activate
+pip install SimpleWebSocketServer
+pip freeze
+```
+Installing 
+cd /etc/supervisor/conf.d
+sudo vim nexusgo.conf 
+
+```
+[supervisord]
+logfile=websocket.log
+loglevel=debug
+nodaemon=true
+
+
+[program:websocket]
+command=/home/ort/Developer/python/python.websocket/venv/bin/python2.7 websocket.py
+directory=/home/ort/Developer/python/python.websocket
+autostart=false
+autorestart=false
+startretries=0
+
+```
+Reload Process
+```
+sudo supervisorctl
+reload
+```
+### 6. Installing REACT
+```
+sudo apt-get install nodejs
+sudo apt-get install npm
+nodejs -v
+```
