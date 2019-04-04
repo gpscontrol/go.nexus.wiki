@@ -162,6 +162,7 @@ Installing pip
 sudo apt-get install python-minimal
 sudo apt install python-pip
 sudo apt install virtualenv
+apt-get -y install libmysqlclient-dev
 ```
 Installing subdirectory
 ```
