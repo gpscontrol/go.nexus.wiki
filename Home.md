@@ -181,7 +181,7 @@ pip freeze
 Installing supervisor
 ```
 cd /etc/supervisor/conf.d
-sudo vim nexusgo.conf 
+sudo vim websocket.conf 
 ```
 Insert the following:
 ```
