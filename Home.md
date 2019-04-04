@@ -240,8 +240,8 @@ command=/usr/local/bin/npm start
 directory=/home/ort/Developer/react/react.nexus
 
 autostart=true
-autorestart=true
-startretries=3
+autorestart=false
+startretries=0                           
 ```
 
 ### Install Virtual tracker
