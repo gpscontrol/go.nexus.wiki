@@ -231,11 +231,11 @@ sudo vim nexusreact.conf
 Insert the following:
 ```
 [supervisord]
-logfile=react.log
+logfile=nexusreact.log
 loglevel=debug
 nodaemon=true
 
-[program:react]
+[program:nexusreact]
 command=/usr/local/bin/npm start
 directory=/home/ort/Developer/react/react.nexus
 
