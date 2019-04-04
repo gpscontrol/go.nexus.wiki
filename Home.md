@@ -215,6 +215,8 @@ sudo n stable
 cd ~/Developer
 mkdir react
 cd react
+git clone https://github.com/gpscontrol/react.nexus.git
+npm install
 ```
 **Edit src/ and change ip
 ```
@@ -224,6 +226,7 @@ Installing supervisor
 ```
 cd /etc/supervisor/conf.d
 sudo vim nexusreact.conf
+
 ```
 Insert the following:
 ```
