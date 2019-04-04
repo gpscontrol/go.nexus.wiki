@@ -80,6 +80,7 @@ mysql -u ort -p
 Enter password
 ```
 create database nexus;
+use nexus;
  CREATE TABLE `logger` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `imei` varchar(16) NOT NULL,
