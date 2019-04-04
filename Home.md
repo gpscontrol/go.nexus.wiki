@@ -103,6 +103,7 @@ quit
 ```
 ### 4. Installing GO
 ```
+cd /tmp
 wget https://dl.google.com/go/go1.12.1.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.12.1.linux-amd64.tar.gz 
 cd ~
