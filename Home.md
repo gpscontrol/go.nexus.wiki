@@ -237,7 +237,7 @@ nodaemon=true
 
 [program:nexusreact]
 command=/usr/local/bin/npm start
-directory=/home/ort/Developer/react/react.nexus:q
+directory=/home/ort/Developer/react/react.nexus
 :
 autostart=true
 autorestart=true
